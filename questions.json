@@ -1,0 +1,492 @@
+{
+  "heading": "Assessment",
+  "topics": [
+    {
+        "heading": "Adverbs and their types",
+        "questions": [
+  
+  {
+    "questionNo": 1,
+    "question": "Identify the adverb of place in the sentence: \"We will meet you outside.\"",
+    "options": [
+      { "text": "We" },
+      { "text": "will" },
+      { "text": "meet" },
+      { "text": "outside" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 2,
+    "question": "\"Very\" is an adverb of degree.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "Which of the following is an adverb of frequency?",
+    "options": [
+      { "text": "Never" },
+      { "text": "Quickly" },
+      { "text": "Very" },
+      { "text": "Now" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "Identify the correct pair with respect to the sentence: <br>\"She danced gracefully.\"",
+    "options": [
+      { "text": "She - frequency" },
+      { "text": "danced - manner" },
+      { "text": "gracefully - manner" },
+      { "text": "None of the above" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": "\"Always\" is an adverb of manner.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  }
+
+
+  ]
+},
+      {
+        "heading": "Adjective v/s Adverbs",
+        "questions": [
+  
+  
+  {
+    "questionNo": 6,
+    "question": "Identify the adjective in the sentence:<br> \"The rapidly flowing river was dangerous.\"",
+    "options": [
+      { "text": "Rapidly" },
+      { "text": "Flowing" },
+      { "text": "River" },
+      { "text": "Dangerous" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 7,
+    "question": "Which is the correct form to complete the sentence:<br> \"He plays the piano _____\"?",
+    "options": [
+      { "text": "Good" },
+      { "text": "Well" },
+      { "text": "Goodly" },
+      { "text": "Better" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "Which word is an adjective in the sentence: <br>\"The brightly lit room was spacious\"?",
+    "options": [
+      { "text": "Brightly" },
+      { "text": "Lit" },
+      { "text": "Room" },
+      { "text": "Spacious" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 9,
+    "question": "Choose the correct form to complete the sentence: <br>\"The artist painted the portrait _____.\"",
+    "options": [
+      { "text": "Careful" },
+      { "text": "Carefulness" },
+      { "text": "Carefully" },
+      { "text": "Caring" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": "Identify the adjective and the adverb in the sentence:<br> \"The quickly moving car swerved to avoid the big pothole.\"",
+    "options": [
+      { "text": "Quickly (adverb), big (adjective)" },
+      { "text": "Moving (adjective), swerved (adverb)" },
+      { "text": "Car (adjective), pothole (adverb)" },
+      { "text": "Swerved (adverb), quickly (adjective)" }
+    ],
+    "answer": 0
+  }
+
+
+  ]
+
+       
+      },
+      {
+        "heading": "Subject and Predicate (Simple)",
+        "questions": [
+  
+ 
+  {
+    "questionNo": 11,
+    "question": "In the sentence “The basket of apples fell off the table,” the simple subject is “basket.”",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": "Identify the simple subject in the sentence:<br>“During the storm, a branch from the tree crashed onto the road.”",
+    "options": [
+      { "text": "branch" },
+      { "text": "tree" },
+      { "text": "road" },
+      { "text": "storm" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": "Identify the simple predicate in the sentence:<br>“After the race, the exhausted runner collapsed.”",
+    "options": [
+      { "text": "exhausted" },
+      { "text": "runner" },
+      { "text": "after the race" },
+      { "text": "collapsed" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 14,
+    "question": "In the sentence “The painting on the wall amazed the visitors,” the simple subject is “wall.”",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": "In the sentence “The keys near the door jingled softly,” the simple subject is keys.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  }
+]
+          
+      },
+      {
+        "heading": "Subject and Predicate (Complete and Compound)",
+        "questions": [
+
+  {
+    "questionNo": 16,
+    "question": "Which sentence contains a compound subject?",
+    "options": [
+      { "text": "The girl laughed loudly." },
+      { "text": "The teacher marked the books." },
+      { "text": "The boy and his cousin fixed the bicycle." },
+      { "text": "The baby slept quietly." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 17,
+    "question": "Which sentence has a compound predicate?",
+    "options": [
+      { "text": "The owl hooted at night." },
+      { "text": "The dancer spun gracefully." },
+      { "text": "The chef chopped vegetables and cooked soup." },
+      { "text": "The river flows gently." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": "In the sentence “The shiny red car sped down the road,” the complete subject is “shiny red car.”",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": "The sentence “My friends laughed and shouted loudly” has a compound predicate.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": "Identify the complete predicate in the sentence:<br>“My grandmother in the village tells wonderful stories at night.”",
+    "options": [
+      { "text": "My grandmother in the village" },
+      { "text": "tells" },
+      { "text": "wonderful stories" },
+      { "text": "tells wonderful stories at night" }
+    ],
+    "answer": 3
+  }
+
+
+]            
+      },
+      {
+        "heading": "Sentences, Fragments, and Run-ons",
+        "questions": [
+
+  {
+    "questionNo": 21,
+    "question": "How can you fix this fragment: <br>\"Because the car broke down\"?",
+    "options": [
+      { "text": "Add a full stop at the end." },
+      { "text": "Remove \"Because.\"" },
+      { "text": "Add an independent clause: \"Because the car broke down, we were late.\"" },
+      { "text": "Change \"broke\" to \"breaks.\"" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 22,
+    "question": "Which sentence uses correct punctuation to avoid a run-on sentence?",
+    "options": [
+      { "text": "It was raining heavily we decided to stay indoors." },
+      { "text": "It was raining heavily, so we decided to stay indoors." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 23,
+    "question": "Which is a fragment?",
+    "options": [
+      { "text": "Before the opening credits." },
+      { "text": "We arrived just in time." },
+      { "text": "The movie starts at eight." },
+      { "text": "The theatre was packed." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 24,
+    "question": "Identify the run-on sentence:",
+    "options": [
+      { "text": "The sun set. The stars came out." },
+      { "text": "The sun set, and the stars came out." },
+      { "text": "The sun set the stars came out." },
+      { "text": "None of the above" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 25,
+    "question": "Identify the complete sentence:",
+    "options": [
+      { "text": "After the long journey." },
+      { "text": "But happy travellers." },
+      { "text": "Finally, at last." },
+      { "text": "The hikers reached the mountain summit." }
+    ],
+    "answer": 3
+  }
+
+
+]
+ },
+      {
+        "heading": "Capitalisation",
+        "questions": [
+
+  {
+    "questionNo": 26,
+    "question": "\"______ Maria lives in _______.\"",
+    "options": [
+      { "text": "aunt, rome" },
+      { "text": "Aunt, Rome" },
+      { "text": "Aunt, rome" },
+      { "text": "aunt, Rome" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 27,
+    "question": "Which acronym is correctly capitalised?",
+    "options": [
+      { "text": "NaSa" },
+      { "text": "UNICEf" },
+      { "text": "UNESCO" },
+      { "text": "FiFa" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": "28",
+    "question": "Which sentence is correct?",
+    "options": [
+      { "text": "The book \"war and peace\" is long." },
+      { "text": "The book “war and Peace” is long." },
+      { "text": "The book \"War And Peace\" is long." },
+      { "text": "The book \"War and Peace\" is long." }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 29,
+    "question": "\"She speaks ______ and _______.\"",
+    "options": [
+      { "text": "french, spanish" },
+      { "text": "French, Spanish" },
+      { "text": "French, spanish" },
+      { "text": "french, Spanish" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 30,
+    "question": "Which book title is correctly capitalised and formatted?",
+    "options": [
+      { "text": "to kill a mockingbird" },
+      { "text": "TO KILL A MOCKINGBIRD" },
+      { "text": "To kill A Mockingbird" },
+      { "text": "To Kill a Mockingbird" }
+    ],
+    "answer": 3
+  }
+
+
+]
+ },
+      {
+        "heading": "Author’s purpose and tone",
+        "questions": [
+  {
+    "questionNo": 31,
+    "question": "A news article about a recent flood is written to:",
+    "options": [
+      { "text": "Entertain" },
+      { "text": "Persuade" },
+      { "text": "Inform" },
+      { "text": "Describe" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 32,
+    "question": "Identify the tone:<br>\"If you don’t return the money, you’ll regret it.\"",
+    "options": [
+      { "text": "Threatening" },
+      { "text": "Suspicious" },
+      { "text": "Sympathetic" },
+      { "text": "Disapproving" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 33,
+    "question": "What is the purpose of a speech encouraging students to recycle?",
+    "options": [
+      { "text": "To entertain" },
+      { "text": "To persuade" },
+      { "text": "To describe" },
+      { "text": "To manipulate" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 34,
+    "question": "Read the text.<br>Once upon a time, a kind rabbit helped a lost turtle find its way home. Along the way, they faced challenges like crossing rivers and climbing hills, but they became good friends by the end of the journey.<br>What is the author’s purpose?",
+    "options": [
+      { "text": "To entertain readers with a fun story" },
+      { "text": "To teach readers how to help animals" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 35,
+    "question": "Read the text.<br>Did you know that honeybees play an important role in pollination? They transfer pollen between flowers, helping plants grow fruits and seeds. Without honeybees, many crops would not grow, affecting food supplies worldwide.<br>What is the author’s purpose?",
+    "options": [
+      { "text": "To inform readers about the importance of honeybees" },
+      { "text": "To persuade readers to protect honeybees" }
+    ],
+    "answer": 0
+  }
+
+]
+ },
+      {
+        "heading": "Word meanings",
+        "questions": [
+ 
+  {
+    "questionNo": 36,
+    "question": "What does the word serenity mean?",
+    "options": [
+      { "text": "A loud and busy place" },
+      { "text": "A state of calm and peace" },
+      { "text": "A moment of confusion" },
+      { "text": "A state of fear" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 37,
+    "question": "Which word best fits the sentence?<br>“The school rewarded her for her _______ in arriving early every day.”",
+    "options": [
+      { "text": "peeling" },
+      { "text": "punctuality" },
+      { "text": "acceptance" },
+      { "text": "point" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 38,
+    "question": "Which sentence uses “tremble” correctly?",
+    "options": [
+      { "text": "The leaves tremble because they are too heavy." },
+      { "text": "The lion trembled loudly at the zoo." },
+      { "text": "She began to tremble with nervousness before stepping on stage." },
+      { "text": "He trembled the door open." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 39,
+    "question": "Choose the correct meaning of squandered.",
+    "options": [
+      { "text": "wasted carelessly" },
+      { "text": "shared happily" },
+      { "text": "saved carefully" },
+      { "text": "earned quickly" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 40,
+    "question": "Which sentence uses the word “mercy” correctly?",
+    "options": [
+      { "text": "He showed mercy by shouting at the child." },
+      { "text": "The cat slept in mercy all afternoon." },
+      { "text": "The judge showed mercy by giving a lighter punishment." },
+      { "text": "Mercy means to run very fast." }
+    ],
+    "answer": 2
+  }
+
+]
+
+
+                 
+      }
+  ]
+}
